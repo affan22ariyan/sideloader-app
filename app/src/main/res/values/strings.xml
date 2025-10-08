@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DeviceLocker</string>
+    <string name="access_desc">EMI locker protection</string>
+</resources>

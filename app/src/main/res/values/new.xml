@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><!-- This is the root layout container. All other UI elements go inside it. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@android:color/black" android:gravity="center" android:padding="32dp">
+
+    <!-- A LinearLayout to group the centered items vertically. -->
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical">
+
+        <!-- THIS is where the TextView belongs. -->
+        <TextView android:id="@+id/text_locked_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DEVICE IS LOCKED" android:textColor="@android:color/white" android:textSize="28sp" android:textStyle="bold" />
+
+        <TextView android:id="@+id/text_contact" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:ellipsize="marquee" android:focusable="true" android:focusableInTouchMode="true" android:marqueeRepeatLimit="marquee_forever" android:singleLine="true" android:text="Contact 98022-99999 to unlock" android:textAlignment="center" android:textColor="@android:color/white" android:textSize="18sp" />
+
+        <EditText android:id="@+id/edit_unlock_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:backgroundTint="@android:color/white" android:ems="8" android:gravity="center" android:hint="Unlock Code" android:inputType="numberPassword" android:maxLength="6" android:textColor="@android:color/white" android:textColorHint="@android:color/darker_gray" />
+
+        <Button android:id="@+id/button_unlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Unlock" />
+
+    </LinearLayout>
+</RelativeLayout>
